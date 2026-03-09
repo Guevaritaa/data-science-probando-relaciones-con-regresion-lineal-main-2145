@@ -1,2 +1,2 @@
-# data-science-probando-relaciones-con-regresion-lineal-main-2145
-Data-science
+# 2145-data-science-probando-relaciones-con-regresion-lineal
+Este repositorio corresponde al entrenamiento de Data Science: Probando relaciones con regresión lineal de Alura Latam.
